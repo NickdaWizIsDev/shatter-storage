@@ -1,0 +1,73 @@
+$C = "../Common.ui";
+
+Group {
+  Anchor: (Width: 122, Height: 98);
+  Padding: (Full: 3);
+
+  ItemSlotButton #CardButton {
+    Anchor: (Full: 0);
+    LayoutMode: Full;
+    Padding: 2;
+    Style: (
+      Default: (
+        Background: #252f3a,
+      ),
+      Hovered: (
+        Background: #c9a050,
+      ),
+      Pressed: (
+        Background: #a08040,
+      ),
+      Disabled: (
+        Background: #1a1e24,
+      ),
+      Sounds: $C.@ButtonSounds,
+    );
+
+    Group #CardInner {
+      Anchor: (Full: 0);
+      LayoutMode: Top;
+      Background: #1c2835;
+      Padding: (Top: 5, Horizontal: 4, Bottom: 3);
+
+      Group #SlotRow {
+        Anchor: (Height: 54);
+        LayoutMode: CenterMiddle;
+
+        Group #SlotBox {
+          Anchor: (Width: 52, Height: 52);
+
+          ItemSlot #ItemSlot {
+            Anchor: (Full: 0);
+            ShowQualityBackground: true;
+          }
+
+          Label #ItemQuantity {
+            Anchor: (Right: 4, Bottom: 2);
+            Style: (
+              FontSize: 13,
+              TextColor: #ffffff,
+              OutlineColor: #000000(0.75),
+              HorizontalAlignment: End,
+              VerticalAlignment: End,
+              RenderBold: true,
+            );
+            Text: "";
+          }
+        }
+      }
+
+      Label #ItemName {
+        FlexWeight: 1;
+        Style: (
+          FontSize: 11,
+          TextColor: #dbe4ee,
+          HorizontalAlignment: Center,
+          VerticalAlignment: Center,
+          Wrap: true,
+        );
+        Text: "";
+      }
+    }
+  }
+}

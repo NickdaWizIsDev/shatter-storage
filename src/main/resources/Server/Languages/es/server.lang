@@ -1,0 +1,4 @@
+items.Storage_Heart.name = Storage Heart
+items.Storage_Heart.description = Centralized storage heart showing all items across connected chests.
+items.Storage_Connector.name = Storage Connector
+items.Storage_Connector.description = Connects distant chests into a Storage Heart network.

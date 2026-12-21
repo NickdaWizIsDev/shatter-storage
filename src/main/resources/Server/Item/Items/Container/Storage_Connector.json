@@ -1,0 +1,101 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Storage_Connector.name",
+    "Description": "server.items.Storage_Connector.description"
+  },
+  "Categories": [
+    "Furniture.Containers",
+    "Blocks.Wood"
+  ],
+  "Icon": "Icons/ItemsGenerated/Wood_Softwood_Beam.png",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  },
+  "MaxStack": 100,
+  "PlayerAnimationsId": "Item",
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": "Block_Secondary"
+  },
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_All",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Fieldcraft",
+        "Type": "Crafting",
+        "Categories": [
+          "Tools"
+        ]
+      },
+      {
+        "Id": "Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Workbench_Survival"
+        ]
+      },
+      {
+        "Id": "Builders",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Beam"
+        ]
+      }
+    ],
+    "OutputQuantity": 4
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Structures/Tubes/Long_Thin.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Structures/Tubes/Long_Thin_Textures/Softwood.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Wood",
+    "HitboxType": "Beam_Thin",
+    "VariantRotation": "Pipe",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Storage_Connector"
+      }
+    },
+    "BlockParticleSetId": "Wood",
+    "BlockSoundSetId": "Branch",
+    "PhysicalMaterialId": "Wood",
+    "Supporting": {
+      "Down": [
+        {
+          "FaceType": "Wood_Beam"
+        }
+      ],
+      "Up": [
+        {
+          "FaceType": "Wood_Beam"
+        }
+      ]
+    },
+    "ParticleColor": "#65482d",
+    "TextureComputedColor": "#5A3A23"
+  }
+}
