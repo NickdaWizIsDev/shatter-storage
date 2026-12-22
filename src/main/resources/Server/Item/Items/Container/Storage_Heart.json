@@ -30,10 +30,6 @@
   "Recipe": {
     "Input": [
       {
-        "ResourceTypeId": "Wood_Beech",
-        "Quantity": 4
-      },
-      {
         "ResourceTypeId": "Wood_Trunk",
         "Quantity": 4
       }
